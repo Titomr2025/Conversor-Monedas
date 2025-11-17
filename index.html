@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/style/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+    <title>Conversor de Monedas</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Conversor de monedas Nacional</h1>
+        
+        <div class="converter-box">
+            <div class="input-section">
+                <label>Pesos CLP</label>
+                <input type="number" id="cantidad" value="25000">
+            </div>
+            
+            <div class="input-section">
+                <label>Moneda a convertir:</label>
+                <select id="moneda">
+                    <option value="dolar">Dolar</option>
+                    <option value="euro">Euro</option>
+                    <option value="uf">UF</option>
+                </select>
+            </div>
+            
+            <button id="convertir">Buscar</button>
+            
+            <div id="resultado">
+                <p id="resultado-texto">Resultado: $31.27</p>
+            </div>
+        </div>
+        
+        <div id="error" style="display: none;">
+            <p id="error-texto"></p>
+        </div>
+        
+        <div id="grafico-container" style="display: none;">
+            <canvas id="myChart"></canvas>
+        </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
